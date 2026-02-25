@@ -1,0 +1,257 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #f0f4f8, #dbeafe);
+  color: #1e293b;
+  line-height: 1.5;
+}
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0f172a;
+  padding: 20px 60px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#im {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.top {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+
+.but {
+  display: flex;
+  gap: 20px;
+}
+
+.but button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  
+}
+
+.but button:hover {
+  background-color: white;
+  color: #0f172a;
+  transform: scale(1.05);
+}
+
+.fp {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #e0f2fe, #f0f9ff);
+}
+
+.fp h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.fp h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 40px;
+  color: #334155;
+}
+
+.fp div {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.fp button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.fp button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .but {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .fp h1 {
+    font-size: 36px;
+  }
+
+  .fp h2 {
+    font-size: 18px;
+  }
+}
+.developer-form {
+  width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.developer-form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.developer-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.developer-form input,
+.developer-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.developer-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Form container */
+.client-form {
+  max-width: 450px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.client-form h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Labels */
+.client-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  display: block;
+  color: #444;
+}
+
+/* Inputs & Select */
+.client-form input,
+.client-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.client-form input:focus,
+.client-form select:focus {
+  border-color: #667eea;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+/* Submit button */
+.client-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button hover */
+.client-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Button active */
+.client-form button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .client-form {
+    margin: 40px 15px;
+    padding: 25px;
+  }
+}
