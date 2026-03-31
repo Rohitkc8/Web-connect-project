@@ -1,6 +1,6 @@
 import img from "./assets/15.jpg";
 import { useNavigate } from "react-router-dom";
-import Devinfo from "./devinfo";
+import Devinfo from "./Devinfo";
 import clientpage from "./Clientpage";
 import Navbar from "./Navbar";
 

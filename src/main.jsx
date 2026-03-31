@@ -1,12 +1,12 @@
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import Error from './error.jsx'
-import Devinfo from './devinfo.jsx'
+import Error from './Error.jsx'
+import Devinfo from './Devinfo.jsx'
 import {BrowserRouter, Route,Routes  } from 'react-router-dom'
-import Homepage from './homepage.jsx'
+import Homepage from './Homepage.jsx'
 import Clientpage from './Clientpage.jsx'
-import Login from './login.jsx'
+import Login from "./Login.jsx";
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
     <Routes>
